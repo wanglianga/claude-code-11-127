@@ -1,0 +1,8 @@
+services:
+  glyph-workbench:
+    build: .
+    image: glyph-workbench:1.0
+    container_name: glyph-workbench
+    ports:
+      - "8000:80"
+    restart: unless-stopped
